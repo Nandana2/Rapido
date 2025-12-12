@@ -1,0 +1,567 @@
+/* ------------------------- */
+/* HERO SECTION */
+/* ------------------------- */
+
+.hero {
+    background: url("./Screenshot 2025-12-11 175622.png");
+    background-size: cover;
+    background-position: center;
+    padding: 120px 20px;
+}
+
+.ride-box {
+    max-width: 600px;
+    margin: auto;
+}
+
+.ride-input {
+    height: 80px;
+    padding-left: 45px;
+    font-size: 18px;
+}
+
+.ride-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #444;
+}
+
+.book-btn {
+    background: #ffcc00;
+    border: none;
+    height: 60px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.book-btn:hover {
+    background: #e6b800;
+}
+
+
+/* ------------------------- */
+/* NAVBAR */
+/* ------------------------- */
+
+.navbar-brand img {
+    height: 35px;
+}
+
+
+/* ------------------------- */
+/* SERVICES SECTION */
+/* ------------------------- */
+
+/* ======= SERVICES SECTION RESPONSIVE FIX ======= */
+@media (max-width: 768px) {
+
+    .services-section .container {
+        text-align: center;
+    }
+
+    .service-card {
+        width: 140px;
+        height: 90px;
+        margin: auto;
+    }
+
+    .service-card img {
+        height: 55px;
+    }
+}
+
+/* Quick Ride Images: 2 per row on mobile */
+
+
+/* Services Icons: 2 per row on mobile */
+/* ---------------------- */
+/* Services Section       */
+/* ---------------------- */
+
+/* Default (desktop) */
+.services-section .col-6 {
+    flex: 0 0 auto;
+    max-width: 100%;
+}
+
+/* Mobile Portrait: up to 480px */
+@media (max-width: 480px) {
+    .services-section .col-6 {
+        flex: 0 0 48%;        /* 2 icons per row */
+        max-width: 48%;
+        margin-bottom: 10px;
+    }
+}
+
+/* Mobile Landscape: 481px – 767px */
+@media (min-width: 481px) and (max-width: 767px) {
+    .services-section .col-6 {
+        flex: 0 0 48%;        /* 2 icons per row */
+        max-width: 48%;
+        margin-bottom: 10px;
+    }
+}
+
+/* ------------------------- */
+/* QUICK RIDE */
+/* ------------------------- */
+/* Default desktop styling remains same */
+
+
+/* MOBILE (1×1×1×1 stack layout) */
+@media (max-width: 576px) {
+
+    /* Keep flex-wrap and row layout */
+    .d-flex.flex-wrap.gap-4 {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px !important; /* spacing between images */
+    }
+
+    /* Each image takes slightly more space: 2 images per row */
+    .ride-img {
+        flex: 0 0 48%;       /* slightly bigger */
+        max-width: 48%;
+        margin-top: 10px !important;
+    }
+
+    /* Remove stagger margin */
+    .ride-img.mt-3 {
+        margin-top: 10px !important;
+    }
+}
+
+
+./*-------------------- */
+/* EARN SECTION */
+
+.earn-section {
+    background-color:azure;
+    padding: 70px 0;
+}
+
+.earn-container {
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    flex-wrap: wrap;      /* ✅ Prevent overflow */
+}
+
+/* LEFT IMAGE COLUMN */
+.earn-images {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;      /* ✅ Allow wrapping on mobile */
+}
+
+.bottom-row {
+    margin-left: 40px;
+}
+
+
+
+/* RIGHT TEXT COLUMN */
+.earn-text {
+    padding-right: 100px;
+    
+}
+
+.earn-text h2 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.earn-text p {
+    font-size: 20px;
+}
+
+.earn-btn {
+    background: #0E1424;
+    padding: 14px 28px;
+    border-radius: 40px;
+    color: white;
+    font-size: 20px;
+    border: none;
+}
+.ride-img,
+.earn-img {
+    width: 210px;        /* set same width */
+    height: 210px;       /* set same height */
+    object-fit: cover;   /* keeps images properly cropped */
+    border-radius: 20px; /* optional – to match Rapido look */
+}
+
+
+/* ---------------------- */
+/* 📱 RESPONSIVE FIXES    */
+/* ---------------------- */
+
+/* Tablet */
+@media (max-width: 992px) {
+    .earn-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .bottom-row {
+        margin-left: 0;
+    }
+
+    /* .earn-img {
+        width: 180px;
+        height: 180px;
+    } */
+
+    .earn-text {
+        padding-right: 0;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    .row {
+        justify-content: center;
+    }
+
+   
+
+    .bottom-row {
+        margin-left: 0;
+    }
+
+    .earn-text h2 {
+        font-size: 32px;
+    }
+}
+
+
+/* ------------------------- */
+/* SAFETY SECTION */
+/* ------------------------- */
+
+.safety-section {
+    background:white;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-left: 100px;
+    margin-right: 100px;
+   
+}
+
+.safety-container {
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    
+    gap: 80px;
+}
+.safety-section p{
+    font-size: 30px;
+}
+.safety-img {
+    width: 520px;
+    border-radius: 30px;
+}
+
+
+/* ------------------------- */
+/* DOWNLOAD SECTION */
+/* ------------------------- */
+
+/* DOWNLOAD SECTION */
+.download-section {
+   
+   
+    color: white;
+}
+
+.app-icon {
+    width: 90px;
+    border-radius: 20px;
+}
+
+.underline-yellow {
+    width: 70px;
+    height: 4px;
+    background: #fcd535;
+    margin: auto;
+    border-radius: 5px;
+}
+
+
+/* SOCIAL ICONS */
+.social-section {
+    width: 100%;
+    background: #fff;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    padding: 30px 0;
+    font-size: 40px;
+}
+
+.social-icons i {
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.social-icons i:hover {
+    transform: scale(1.2);
+}
+
+/* Line above & below */
+.line {
+    width: 100%;
+    height: 2px;
+    background: #ccc;
+    border: none;
+    margin: 0;
+}
+
+
+
+/* ------------------------- */
+/* SOCIAL ICONS */
+/* ------------------------- */
+
+/* LINE ABOVE & BELOW */
+
+
+
+/* SOCIAL ICONS */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding: 40px 0;
+}
+
+.social-icons img {
+    width: 48px;
+    transition: 0.3s ease;
+}
+
+.social-icons img:hover {
+    transform: scale(1.15);
+}
+
+
+/* FOOTER */
+.footer {
+    background: #fff;
+    padding: 50px 80px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; 
+    gap: 60px;
+    align-items: start;
+}
+
+.footer-logo {
+    width: 140px;
+    margin-bottom: 15px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    padding: 7px 0;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.footer-col ul li:hover {
+    text-decoration: underline;
+}
+
+/* Footer Social Icons Small */
+.footer-social {
+    display: flex;
+    gap: 20px;
+    font-size: 28px;
+}
+
+.footer-social i:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+.footer .copyright {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 16px;
+}
+
+
+/* ------------------------------------------------ */
+/* 📱 RESPONSIVE FIXES */
+/* ------------------------------------------------ */
+
+
+/* Tablets (max-width: 992px) */
+@media (max-width: 992px) {
+
+    .tst {
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .earn-container,
+    .safety-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .earn-images img,
+    .earn-img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .bottom-row {
+        margin-left: 0;
+    }
+
+    .safety-img {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        text-align: center;
+    }
+}
+
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+
+    .ride-img {
+        width: 160px;
+        height: 160px;
+    }
+
+    .earn-text {
+        padding-right: 0;
+    }
+
+    .social-icons {
+        gap: 40px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+
+    .ride-input {
+        height: 60px;
+        padding-left: 40px;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .service-card {
+        width: 140px;
+        height: 90px;
+    }
+
+    .ride-img {
+        width: 130px;
+        height: 130px;
+    }
+
+    .earn-img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .safety-img {
+        width: 100%;
+    }
+
+    .social-icons img {
+        width: 34px;
+    }
+
+    .footer {
+        padding: 30px 20px;
+    }
+}
+@media (max-width: 992px) {
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        text-align: center;
+    }
+
+    .footer-social {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
+.line {
+    border: none;               /* Remove default border */
+    height: 2px;                /* Thickness of the line */
+    background-color: #000;     /* Line color */
+    width: 100%;                /* Full width */
+    margin: 20px 0;             /* Space above and below */
+}
+
+
+
+/* Mobile landscape: up to 426px */
+@media (max-width: 426px) {
+
+    /* Make the row flex and wrap */
+    .services-section .row {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    /* Each icon takes ~50% of the row */
+    .services-section .col-6 {
+        flex: 0 0 48% !important;   /* 2 icons per row */
+        max-width: 48% !important;
+        margin-bottom: 10px;
+    }
+
+    .service-card {
+        width: 100%;  /* fill column */
+    }
+}
